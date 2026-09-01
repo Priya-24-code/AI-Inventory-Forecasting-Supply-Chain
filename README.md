@@ -23,7 +23,28 @@ An AI-based inventory management system that uses machine learning to forecast p
 - MySQL
 - Streamlit
 - Jupyter Notebook
+- 
+## Dashboard
 
+This project includes an interactive Power BI dashboard for analyzing:
+- Total Revenue
+- Total Orders
+- Inventory
+- Sales and Supply Chain Performance
+- AI-based Inventory Forecasting
+- Reorder Recommendations
+
+The Power BI dashboard file is available in the `dashboard` folder.
+
+## SQL Analysis
+
+SQL queries were used for:
+- Data analysis
+- Order analysis
+- Inventory analysis
+- Customer and product analysis
+
+- 
 ## 🤖 Machine Learning
 
 The project uses a Random Forest Regression model to predict future product demand based on historical order data.
