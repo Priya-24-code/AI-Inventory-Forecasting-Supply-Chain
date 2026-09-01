@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Brand,Cost,Selling_Price
+1,Product_1,Books,Dell,2256,3030
+2,Product_2,Home & Kitchen,LG,1859,2782
+3,Product_3,Books,Samsung,2614,3424
+4,Product_4,Books,Dell,188,453
+5,Product_5,Clothing,Adidas,1485,2253
+6,Product_6,Books,Dell,4350,5022
+7,Product_7,Electronics,LG,1555,2130
+8,Product_8,Beauty,HP,2138,3050
+9,Product_9,Beauty,Nike,3760,4513
+10,Product_10,Clothing,Puma,3345,3889
+11,Product_11,Beauty,Samsung,4021,4309
+12,Product_12,Books,Adidas,2733,3632
+13,Product_13,Home & Kitchen,LG,2512,3095
+14,Product_14,Beauty,Samsung,4751,5484
+15,Product_15,Beauty,Boat,2979,3143
+16,Product_16,Home & Kitchen,Boat,828,913
+17,Product_17,Clothing,Adidas,3331,3804
+18,Product_18,Beauty,Puma,2458,3339
+19,Product_19,Sports,Nike,458,1307
+20,Product_20,Beauty,Nike,3222,4122
+21,Product_21,Sports,Puma,590,1106
+22,Product_22,Sports,Nike,4840,5140
+23,Product_23,Sports,Dell,3912,4811
+24,Product_24,Books,Boat,2753,2981
+25,Product_25,Beauty,Apple,3059,3682
+26,Product_26,Beauty,Sony,1800,1989
+27,Product_27,Sports,Boat,3934,4117
+28,Product_28,Home & Kitchen,Dell,1844,2806
+29,Product_29,Books,Apple,2959,3485
+30,Product_30,Electronics,Nike,3894,4482
+31,Product_31,Beauty,Boat,2018,2200
+32,Product_32,Electronics,Samsung,1650,2012
+33,Product_33,Sports,Samsung,2597,3445
+34,Product_34,Beauty,Boat,4296,5222
+35,Product_35,Sports,Nike,311,1098
+36,Product_36,Home & Kitchen,LG,1899,2860
+37,Product_37,Sports,LG,3807,4111
+38,Product_38,Home & Kitchen,Apple,1436,2263
+39,Product_39,Books,Adidas,3305,3636
+40,Product_40,Home & Kitchen,Boat,3163,3769
+41,Product_41,Clothing,LG,1303,1422
+42,Product_42,Books,Sony,513,1261
+43,Product_43,Books,Puma,2515,2786
+44,Product_44,Books,Dell,3139,4037
+45,Product_45,Electronics,Boat,4116,4461
+46,Product_46,Electronics,Puma,4187,4937
+47,Product_47,Books,Nike,1182,1462
+48,Product_48,Home & Kitchen,Samsung,833,1103
+49,Product_49,Clothing,Sony,4770,5123
+50,Product_50,Books,LG,192,400
+51,Product_51,Beauty,Samsung,4305,4866
+52,Product_52,Books,Adidas,2558,3418
+53,Product_53,Beauty,LG,3010,3503
+54,Product_54,Beauty,Boat,2170,2365
+55,Product_55,Clothing,Samsung,700,1275
+56,Product_56,Beauty,HP,4042,5014
+57,Product_57,Sports,HP,2941,3478
+58,Product_58,Electronics,Samsung,1325,1494
+59,Product_59,Home & Kitchen,Puma,1002,1496
+60,Product_60,Sports,Adidas,4185,4674
+61,Product_61,Electronics,Boat,2237,2788
+62,Product_62,Sports,Samsung,150,409
+63,Product_63,Beauty,Sony,1972,2491
+64,Product_64,Sports,Apple,3837,4279
+65,Product_65,Sports,Puma,4346,4581
+66,Product_66,Sports,Samsung,2711,3061
+67,Product_67,Clothing,Dell,1722,2657
+68,Product_68,Books,LG,3196,3547
+69,Product_69,Home & Kitchen,Nike,2771,3212
+70,Product_70,Books,Nike,1588,1919
+71,Product_71,Home & Kitchen,Adidas,4042,4498
+72,Product_72,Home & Kitchen,Nike,3426,4006
+73,Product_73,Beauty,Sony,3024,3367
+74,Product_74,Electronics,Dell,1719,2365
+75,Product_75,Electronics,LG,2168,2322
+76,Product_76,Home & Kitchen,Boat,2017,2404
+77,Product_77,Sports,Dell,556,679
+78,Product_78,Books,Adidas,2467,3127
+79,Product_79,Sports,Apple,969,1566
+80,Product_80,Beauty,HP,1546,2083
+81,Product_81,Electronics,Boat,1757,2717
+82,Product_82,Sports,Boat,4110,4680
+83,Product_83,Beauty,Puma,492,679
+84,Product_84,Home & Kitchen,Puma,1553,1720
+85,Product_85,Beauty,Nike,929,1106
+86,Product_86,Electronics,HP,1278,1924
+87,Product_87,Sports,Puma,1457,2401
+88,Product_88,Beauty,Puma,3175,4059
+89,Product_89,Electronics,LG,3618,4418
+90,Product_90,Books,LG,3749,4457
+91,Product_91,Beauty,Nike,663,790
+92,Product_92,Sports,Nike,2930,3846
+93,Product_93,Sports,Dell,4881,5851
+94,Product_94,Sports,Apple,2820,3272
+95,Product_95,Electronics,Sony,3836,4254
+96,Product_96,Sports,LG,1740,2683
+97,Product_97,Clothing,Dell,2633,3482
+98,Product_98,Sports,Apple,288,881
+99,Product_99,Electronics,Nike,447,712
+100,Product_100,Electronics,Nike,2877,3195
+101,Product_101,Home & Kitchen,HP,2930,3354
+102,Product_102,Clothing,Dell,3732,4298
+103,Product_103,Sports,Apple,332,388
+104,Product_104,Sports,Nike,1988,2798
+105,Product_105,Books,Apple,3306,3458
+106,Product_106,Beauty,Dell,1118,1660
+107,Product_107,Beauty,Apple,3700,3830
+108,Product_108,Electronics,Samsung,2661,2945
+109,Product_109,Electronics,Samsung,1653,2093
+110,Product_110,Books,Puma,4723,5695
+111,Product_111,Beauty,Dell,2226,2988
+112,Product_112,Beauty,Nike,1962,2134
+113,Product_113,Home & Kitchen,Boat,541,610
+114,Product_114,Beauty,Dell,3160,3243
+115,Product_115,Books,Puma,1031,1505
+116,Product_116,Clothing,Puma,4132,4857
+117,Product_117,Home & Kitchen,Dell,3822,4320
+118,Product_118,Sports,Puma,305,897
+119,Product_119,Beauty,Apple,2211,2812
+120,Product_120,Electronics,Nike,3101,3935
+121,Product_121,Clothing,Boat,1356,2111
+122,Product_122,Sports,Sony,1836,2434
+123,Product_123,Beauty,Puma,1674,2141
+124,Product_124,Clothing,Nike,296,716
+125,Product_125,Home & Kitchen,Dell,122,994
+126,Product_126,Sports,Apple,1406,2109
+127,Product_127,Books,Sony,3462,4144
+128,Product_128,Sports,Dell,825,1144
+129,Product_129,Beauty,Apple,1479,1796
+130,Product_130,Books,Puma,1075,1490
+131,Product_131,Books,Samsung,2529,2884
+132,Product_132,Clothing,Adidas,1349,2185
+133,Product_133,Beauty,Puma,3642,4263
+134,Product_134,Books,HP,2835,3523
+135,Product_135,Clothing,Nike,3782,4514
+136,Product_136,Sports,Sony,3605,4499
+137,Product_137,Books,HP,2618,3431
+138,Product_138,Sports,HP,2472,3031
+139,Product_139,Clothing,HP,1605,2027
+140,Product_140,Clothing,Puma,1006,1353
+141,Product_141,Books,Samsung,1048,1727
+142,Product_142,Home & Kitchen,Sony,1809,2505
+143,Product_143,Clothing,LG,3206,3708
+144,Product_144,Clothing,LG,948,1365
+145,Product_145,Books,Apple,3236,3843
+146,Product_146,Books,Dell,2197,3131
+147,Product_147,Home & Kitchen,LG,2165,2360
+148,Product_148,Home & Kitchen,Nike,987,1769
+149,Product_149,Clothing,Apple,1382,1802
+150,Product_150,Clothing,Samsung,4641,5334
+151,Product_151,Electronics,Sony,3028,3815
+152,Product_152,Beauty,Nike,2703,2984
+153,Product_153,Home & Kitchen,Adidas,4040,4205
+154,Product_154,Electronics,HP,3758,4367
+155,Product_155,Electronics,HP,4959,5314
+156,Product_156,Sports,Apple,2945,3507
+157,Product_157,Books,Boat,2676,3207
+158,Product_158,Beauty,HP,3344,4275
+159,Product_159,Electronics,Dell,1068,1328
+160,Product_160,Sports,Adidas,1345,1964
+161,Product_161,Books,Sony,3425,4357
+162,Product_162,Home & Kitchen,Nike,2117,2500
+163,Product_163,Electronics,Sony,4155,4233
+164,Product_164,Clothing,HP,3248,3661
+165,Product_165,Home & Kitchen,Adidas,3700,4198
+166,Product_166,Clothing,Dell,1330,1434
+167,Product_167,Electronics,Apple,1465,2046
+168,Product_168,Beauty,HP,4757,5128
+169,Product_169,Electronics,HP,1293,1712
+170,Product_170,Electronics,HP,3497,3747
+171,Product_171,Books,Samsung,104,710
+172,Product_172,Sports,Dell,956,1712
+173,Product_173,Sports,Puma,2420,2495
+174,Product_174,Home & Kitchen,Dell,3933,4612
+175,Product_175,Beauty,LG,1784,2600
+176,Product_176,Sports,Dell,4294,5290
+177,Product_177,Electronics,Samsung,1007,1561
+178,Product_178,Clothing,Apple,2407,3396
+179,Product_179,Clothing,LG,4651,5381
+180,Product_180,Home & Kitchen,HP,4513,5206
+181,Product_181,Beauty,HP,2889,3830
+182,Product_182,Clothing,Dell,4724,4872
+183,Product_183,Books,Dell,2109,2251
+184,Product_184,Clothing,Dell,1856,2539
+185,Product_185,Home & Kitchen,HP,478,1439
+186,Product_186,Electronics,Boat,2786,3457
+187,Product_187,Books,HP,3692,4565
+188,Product_188,Clothing,Sony,221,774
+189,Product_189,Sports,Puma,4823,5344
+190,Product_190,Sports,Puma,105,820
+191,Product_191,Clothing,LG,751,1383
+192,Product_192,Electronics,Nike,4339,5193
+193,Product_193,Home & Kitchen,Dell,3424,3540
+194,Product_194,Beauty,Adidas,1264,1654
+195,Product_195,Home & Kitchen,Boat,2839,3660
+196,Product_196,Books,Nike,4724,4784
+197,Product_197,Electronics,LG,4026,4804
+198,Product_198,Home & Kitchen,Puma,2175,2559
+199,Product_199,Home & Kitchen,Boat,2353,3294
+200,Product_200,Sports,LG,1809,2331
+201,Product_201,Clothing,Dell,4954,5229
+202,Product_202,Home & Kitchen,Apple,3131,3546
+203,Product_203,Sports,Puma,886,1026
+204,Product_204,Books,Samsung,2578,2819
+205,Product_205,Beauty,Samsung,2258,3101
+206,Product_206,Sports,Puma,3691,4386
+207,Product_207,Clothing,Sony,850,1136
+208,Product_208,Home & Kitchen,HP,556,620
+209,Product_209,Sports,Puma,2492,3113
+210,Product_210,Clothing,Nike,2994,3718
+211,Product_211,Clothing,HP,2396,3312
+212,Product_212,Clothing,Puma,4536,4738
+213,Product_213,Clothing,LG,2436,2845
+214,Product_214,Electronics,Adidas,2273,2905
+215,Product_215,Books,Dell,2762,3580
+216,Product_216,Electronics,Puma,2110,2513
+217,Product_217,Electronics,Apple,2645,3559
+218,Product_218,Electronics,Adidas,2948,3317
+219,Product_219,Beauty,LG,377,687
+220,Product_220,Clothing,HP,277,868
+221,Product_221,Beauty,Dell,1428,1673
+222,Product_222,Electronics,Boat,4860,5766
+223,Product_223,Clothing,Nike,2780,3412
+224,Product_224,Electronics,Apple,3212,3616
+225,Product_225,Sports,Sony,3912,4349
+226,Product_226,Beauty,Nike,378,906
+227,Product_227,Beauty,Puma,1329,1681
+228,Product_228,Home & Kitchen,Nike,585,709
+229,Product_229,Home & Kitchen,Puma,3151,4136
+230,Product_230,Sports,Sony,521,657
+231,Product_231,Books,Nike,3473,3922
+232,Product_232,Beauty,LG,1621,2596
+233,Product_233,Sports,Sony,2767,2936
+234,Product_234,Clothing,Samsung,653,1652
+235,Product_235,Books,Puma,4421,4693
+236,Product_236,Beauty,LG,1938,2261
+237,Product_237,Sports,LG,1252,2022
+238,Product_238,Beauty,Puma,3900,3974
+239,Product_239,Clothing,Samsung,1629,2140
+240,Product_240,Electronics,Sony,3987,4282
+241,Product_241,Electronics,HP,4709,5567
+242,Product_242,Books,Apple,1926,2828
+243,Product_243,Beauty,HP,1725,2714
+244,Product_244,Home & Kitchen,LG,4165,4652
+245,Product_245,Books,LG,4582,4668
+246,Product_246,Clothing,Sony,842,1231
+247,Product_247,Books,Sony,3618,3681
+248,Product_248,Books,Dell,2659,3197
+249,Product_249,Books,Apple,3828,4155
+250,Product_250,Beauty,Apple,2238,3041
+251,Product_251,Clothing,Apple,1752,2601
+252,Product_252,Sports,Puma,2881,3779
+253,Product_253,Sports,Dell,3328,3937
+254,Product_254,Clothing,Puma,3547,4247
+255,Product_255,Home & Kitchen,Puma,910,1264
+256,Product_256,Beauty,HP,4473,4884
+257,Product_257,Sports,Sony,3822,4325
+258,Product_258,Clothing,Adidas,3457,3689
+259,Product_259,Electronics,Boat,3343,4282
+260,Product_260,Sports,LG,652,1537
+261,Product_261,Beauty,LG,755,1030
+262,Product_262,Books,Puma,2903,3896
+263,Product_263,Clothing,Samsung,2459,2838
+264,Product_264,Books,Samsung,1724,2418
+265,Product_265,Sports,Boat,3815,4176
+266,Product_266,Clothing,Samsung,1011,1951
+267,Product_267,Home & Kitchen,LG,2137,2331
+268,Product_268,Electronics,Adidas,1757,1868
+269,Product_269,Sports,Nike,1058,1459
+270,Product_270,Sports,HP,2800,3478
+271,Product_271,Sports,Apple,2971,3138
+272,Product_272,Electronics,Puma,2509,2850
+273,Product_273,Home & Kitchen,Nike,2896,3392
+274,Product_274,Clothing,Samsung,3216,3901
+275,Product_275,Books,Sony,3082,3149
+276,Product_276,Beauty,Boat,4255,5242
+277,Product_277,Sports,HP,3974,4048
+278,Product_278,Clothing,Boat,2498,3269
+279,Product_279,Clothing,Adidas,2041,2278
+280,Product_280,Books,Nike,1851,2676
+281,Product_281,Books,Dell,4794,5294
+282,Product_282,Clothing,Puma,2206,2992
+283,Product_283,Clothing,Boat,2206,2675
+284,Product_284,Beauty,Adidas,647,753
+285,Product_285,Electronics,Puma,813,1063
+286,Product_286,Home & Kitchen,HP,884,1026
+287,Product_287,Books,Dell,2311,2956
+288,Product_288,Sports,Puma,2237,2342
+289,Product_289,Clothing,HP,4182,4317
+290,Product_290,Clothing,Samsung,418,765
+291,Product_291,Clothing,Adidas,3266,3680
+292,Product_292,Electronics,Dell,1729,2641
+293,Product_293,Sports,HP,432,1187
+294,Product_294,Home & Kitchen,Dell,1861,2588
+295,Product_295,Sports,Apple,4633,5134
+296,Product_296,Electronics,Apple,4389,5157
+297,Product_297,Clothing,Samsung,3262,3717
+298,Product_298,Home & Kitchen,Sony,930,1763
+299,Product_299,Electronics,Boat,298,1166
+300,Product_300,Books,Puma,1756,1986
+301,Product_301,Sports,Boat,2312,2845
+302,Product_302,Electronics,Samsung,4765,5499
+303,Product_303,Sports,Samsung,466,1274
+304,Product_304,Beauty,Boat,3247,3511
+305,Product_305,Home & Kitchen,Apple,3645,4529
+306,Product_306,Books,Adidas,2982,3290
+307,Product_307,Beauty,Samsung,4258,4715
+308,Product_308,Beauty,Sony,1924,2450
+309,Product_309,Electronics,Nike,3887,4747
+310,Product_310,Clothing,Nike,3163,3339
+311,Product_311,Sports,Sony,3476,3943
+312,Product_312,Sports,Dell,2313,3248
+313,Product_313,Home & Kitchen,Apple,4968,5068
+314,Product_314,Sports,Puma,3490,3952
+315,Product_315,Beauty,LG,2328,2899
+316,Product_316,Beauty,LG,4771,5020
+317,Product_317,Beauty,LG,1727,2050
+318,Product_318,Clothing,LG,3104,3495
+319,Product_319,Home & Kitchen,LG,1651,1711
+320,Product_320,Electronics,Dell,4779,5500
+321,Product_321,Home & Kitchen,LG,3888,4124
+322,Product_322,Electronics,Puma,4695,5354
+323,Product_323,Clothing,Nike,4111,4225
+324,Product_324,Books,Apple,3624,3964
+325,Product_325,Clothing,Apple,695,1012
+326,Product_326,Books,Adidas,3253,3409
+327,Product_327,Clothing,HP,499,1398
+328,Product_328,Clothing,Apple,3017,3821
+329,Product_329,Electronics,Adidas,2864,3530
+330,Product_330,Clothing,Sony,4979,5975
+331,Product_331,Home & Kitchen,HP,3717,4717
+332,Product_332,Home & Kitchen,Puma,3609,3864
+333,Product_333,Home & Kitchen,Sony,3793,4768
+334,Product_334,Sports,LG,4559,4964
+335,Product_335,Books,Dell,2420,2646
+336,Product_336,Clothing,Apple,3043,4001
+337,Product_337,Sports,HP,3398,3700
+338,Product_338,Sports,Adidas,3419,4138
+339,Product_339,Beauty,Apple,1132,1968
+340,Product_340,Beauty,Apple,3996,4314
+341,Product_341,Beauty,LG,4469,4917
+342,Product_342,Books,LG,2514,3086
+343,Product_343,Home & Kitchen,Adidas,2168,3071
+344,Product_344,Beauty,Nike,3915,4179
+345,Product_345,Home & Kitchen,Sony,2768,3730
+346,Product_346,Electronics,Nike,4806,5153
+347,Product_347,Books,Nike,1560,2162
+348,Product_348,Clothing,HP,138,1115
+349,Product_349,Electronics,LG,2924,3155
+350,Product_350,Electronics,Samsung,1425,1982
+351,Product_351,Books,Sony,889,1020
+352,Product_352,Electronics,Nike,1524,1745
+353,Product_353,Beauty,Apple,4695,4886
+354,Product_354,Clothing,Apple,1870,2517
+355,Product_355,Books,Nike,962,1540
+356,Product_356,Sports,Sony,4537,4661
+357,Product_357,Clothing,LG,1661,2606
+358,Product_358,Clothing,Dell,2519,2763
+359,Product_359,Books,Boat,1912,2534
+360,Product_360,Home & Kitchen,Apple,1066,1487
+361,Product_361,Clothing,Apple,4324,4395
+362,Product_362,Books,Adidas,2055,2164
+363,Product_363,Electronics,Apple,1131,1837
+364,Product_364,Sports,Samsung,1362,1599
+365,Product_365,Home & Kitchen,Apple,2754,3059
+366,Product_366,Electronics,Apple,824,1793
+367,Product_367,Electronics,Boat,2214,2269
+368,Product_368,Home & Kitchen,Puma,2447,2678
+369,Product_369,Electronics,Sony,3320,3938
+370,Product_370,Clothing,Samsung,586,779
+371,Product_371,Electronics,Nike,1865,1964
+372,Product_372,Beauty,Boat,769,1767
+373,Product_373,Electronics,Dell,172,317
+374,Product_374,Electronics,LG,4332,4895
+375,Product_375,Beauty,Nike,4248,4380
+376,Product_376,Beauty,Puma,2484,3369
+377,Product_377,Clothing,Apple,2924,3644
+378,Product_378,Books,Adidas,2277,3002
+379,Product_379,Beauty,Nike,1508,2244
+380,Product_380,Electronics,HP,1191,1336
+381,Product_381,Sports,Puma,2789,3308
+382,Product_382,Home & Kitchen,Sony,1344,1592
+383,Product_383,Clothing,LG,4342,5337
+384,Product_384,Beauty,Adidas,2966,3096
+385,Product_385,Clothing,LG,1878,2658
+386,Product_386,Sports,Nike,2237,2680
+387,Product_387,Home & Kitchen,Samsung,3110,3180
+388,Product_388,Books,Dell,4908,5280
+389,Product_389,Sports,Apple,4788,5205
+390,Product_390,Books,Boat,4760,5051
+391,Product_391,Books,Nike,2172,3144
+392,Product_392,Electronics,Apple,236,989
+393,Product_393,Sports,Apple,2168,2996
+394,Product_394,Beauty,Puma,2231,3099
+395,Product_395,Beauty,Sony,3102,3532
+396,Product_396,Clothing,Puma,3900,4422
+397,Product_397,Home & Kitchen,Boat,4456,5047
+398,Product_398,Clothing,Sony,4781,5314
+399,Product_399,Clothing,Apple,4748,5355
+400,Product_400,Clothing,HP,422,1003
+401,Product_401,Beauty,Adidas,4497,4780
+402,Product_402,Beauty,Puma,1207,1567
+403,Product_403,Beauty,Puma,678,740
+404,Product_404,Books,LG,1388,1579
+405,Product_405,Electronics,Puma,1420,1801
+406,Product_406,Home & Kitchen,Adidas,3855,4279
+407,Product_407,Beauty,Apple,4783,5308
+408,Product_408,Books,HP,4979,5732
+409,Product_409,Sports,LG,2782,3351
+410,Product_410,Home & Kitchen,Puma,2460,3081
+411,Product_411,Beauty,Puma,3253,4237
+412,Product_412,Home & Kitchen,Dell,1526,1776
+413,Product_413,Books,Puma,4290,4510
+414,Product_414,Beauty,LG,3609,4057
+415,Product_415,Beauty,HP,1042,1781
+416,Product_416,Beauty,Puma,2893,3182
+417,Product_417,Beauty,Puma,4511,5107
+418,Product_418,Books,LG,100,966
+419,Product_419,Books,Dell,3974,4928
+420,Product_420,Books,Nike,2406,2468
+421,Product_421,Beauty,Adidas,4512,5266
+422,Product_422,Books,Sony,1153,1780
+423,Product_423,Beauty,Samsung,1514,2306
+424,Product_424,Beauty,HP,4945,5605
+425,Product_425,Electronics,Adidas,2913,3274
+426,Product_426,Clothing,Dell,3351,4054
+427,Product_427,Sports,Apple,503,837
+428,Product_428,Electronics,HP,338,1095
+429,Product_429,Clothing,Apple,344,805
+430,Product_430,Clothing,Sony,1347,1417
+431,Product_431,Clothing,Boat,2041,2441
+432,Product_432,Home & Kitchen,HP,4414,5292
+433,Product_433,Beauty,Dell,3234,4010
+434,Product_434,Electronics,Apple,3971,4131
+435,Product_435,Electronics,Apple,1696,1944
+436,Product_436,Electronics,LG,3364,4130
+437,Product_437,Clothing,Apple,2368,2594
+438,Product_438,Sports,Boat,1995,2792
+439,Product_439,Beauty,Sony,2182,2232
+440,Product_440,Clothing,Apple,3465,4387
+441,Product_441,Home & Kitchen,Apple,595,712
+442,Product_442,Electronics,Boat,3920,4335
+443,Product_443,Electronics,Boat,2407,2548
+444,Product_444,Books,Sony,514,991
+445,Product_445,Books,Samsung,1603,1741
+446,Product_446,Electronics,LG,3927,4299
+447,Product_447,Clothing,LG,4029,4947
+448,Product_448,Home & Kitchen,Nike,768,1711
+449,Product_449,Beauty,LG,3184,3984
+450,Product_450,Clothing,Dell,1850,2376
+451,Product_451,Books,Dell,3359,3584
+452,Product_452,Clothing,Samsung,591,1129
+453,Product_453,Clothing,Boat,3279,3685
+454,Product_454,Books,Apple,3772,3923
+455,Product_455,Clothing,Boat,798,1476
+456,Product_456,Sports,Adidas,228,815
+457,Product_457,Beauty,LG,407,479
+458,Product_458,Beauty,LG,3447,4254
+459,Product_459,Clothing,LG,3021,3630
+460,Product_460,Beauty,Dell,1470,2380
+461,Product_461,Books,Apple,1129,1579
+462,Product_462,Sports,Samsung,4138,4747
+463,Product_463,Books,Boat,1287,1674
+464,Product_464,Clothing,Apple,284,1254
+465,Product_465,Sports,Samsung,2805,3175
+466,Product_466,Sports,Nike,4764,4935
+467,Product_467,Electronics,LG,2500,3205
+468,Product_468,Beauty,Sony,2740,3265
+469,Product_469,Electronics,Nike,4331,5149
+470,Product_470,Sports,Nike,1940,2886
+471,Product_471,Home & Kitchen,Adidas,1926,2051
+472,Product_472,Home & Kitchen,HP,793,1130
+473,Product_473,Clothing,Sony,1272,1930
+474,Product_474,Clothing,HP,2497,3128
+475,Product_475,Clothing,Samsung,1136,1926
+476,Product_476,Sports,Samsung,492,762
+477,Product_477,Electronics,Sony,4343,5087
+478,Product_478,Sports,Adidas,1212,1269
+479,Product_479,Sports,Sony,962,1331
+480,Product_480,Clothing,LG,4900,5859
+481,Product_481,Clothing,Samsung,1844,2160
+482,Product_482,Clothing,Puma,867,967
+483,Product_483,Sports,HP,447,1418
+484,Product_484,Electronics,Apple,2351,2766
+485,Product_485,Home & Kitchen,Sony,1854,2599
+486,Product_486,Clothing,Puma,4610,4723
+487,Product_487,Beauty,Nike,3938,4540
+488,Product_488,Home & Kitchen,Apple,3956,4176
+489,Product_489,Books,Sony,2431,2686
+490,Product_490,Clothing,LG,1373,2293
+491,Product_491,Beauty,Nike,744,951
+492,Product_492,Sports,Sony,625,937
+493,Product_493,Beauty,Samsung,3792,4099
+494,Product_494,Electronics,Nike,1541,1717
+495,Product_495,Electronics,Nike,1682,2134
+496,Product_496,Beauty,Boat,2201,2761
+497,Product_497,Beauty,HP,1843,2382
+498,Product_498,Electronics,Dell,2117,2598
+499,Product_499,Electronics,Dell,1766,2093
+500,Product_500,Home & Kitchen,Nike,300,657

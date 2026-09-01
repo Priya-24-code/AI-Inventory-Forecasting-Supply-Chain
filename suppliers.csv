@@ -1,0 +1,51 @@
+Supplier_ID,Supplier_Name,Rating,Lead_Time,Country
+1,BlueSky Pvt Ltd 1,2.8,8,India
+2,Fast Logistics 2,4.4,15,China
+3,ABC Traders 3,3.7,13,China
+4,BlueSky Pvt Ltd 4,3.7,11,USA
+5,Smart Wholesale 5,4.3,9,USA
+6,Prime Distributors 6,3.0,15,India
+7,BlueSky Pvt Ltd 7,3.5,7,India
+8,BlueSky Pvt Ltd 8,4.0,8,India
+9,BlueSky Pvt Ltd 9,4.5,8,India
+10,Global Supplies 10,4.0,10,Germany
+11,ABC Traders 11,3.7,10,India
+12,Prime Distributors 12,2.9,13,USA
+13,Sunrise Enterprises 13,4.2,12,USA
+14,Global Supplies 14,3.0,7,China
+15,ABC Traders 15,2.8,2,Japan
+16,BlueSky Pvt Ltd 16,3.1,14,India
+17,Reliable Exports 17,2.7,14,Germany
+18,ABC Traders 18,3.0,13,USA
+19,Sunrise Enterprises 19,4.3,2,Germany
+20,Elite Suppliers 20,4.5,8,Germany
+21,Global Supplies 21,4.9,11,Japan
+22,Smart Wholesale 22,4.1,15,USA
+23,Reliable Exports 23,3.4,12,China
+24,Sunrise Enterprises 24,4.4,6,India
+25,Smart Wholesale 25,2.7,13,China
+26,Elite Suppliers 26,2.9,10,USA
+27,Smart Wholesale 27,4.5,3,China
+28,Global Supplies 28,3.9,10,Germany
+29,Fast Logistics 29,3.8,8,USA
+30,ABC Traders 30,3.2,7,Japan
+31,Fast Logistics 31,4.3,4,China
+32,Fast Logistics 32,3.7,7,China
+33,Reliable Exports 33,3.8,9,Germany
+34,Reliable Exports 34,3.0,10,USA
+35,Fast Logistics 35,2.8,2,Germany
+36,Global Supplies 36,2.8,3,USA
+37,Prime Distributors 37,2.8,11,Germany
+38,ABC Traders 38,3.4,7,India
+39,ABC Traders 39,3.7,3,Germany
+40,Sunrise Enterprises 40,2.7,7,USA
+41,Reliable Exports 41,3.8,4,Germany
+42,Sunrise Enterprises 42,4.1,12,USA
+43,Fast Logistics 43,3.3,12,China
+44,Global Supplies 44,3.1,9,Japan
+45,Prime Distributors 45,2.8,12,Japan
+46,Reliable Exports 46,3.5,4,Germany
+47,Metro Supply 47,3.1,9,China
+48,Elite Suppliers 48,3.0,15,China
+49,Fast Logistics 49,4.6,7,USA
+50,Metro Supply 50,3.0,10,Japan
